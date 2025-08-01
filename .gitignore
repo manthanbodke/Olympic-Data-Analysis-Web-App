@@ -2,3 +2,5 @@ Git_Demo
 Practice
 setup.sh
 Procfile
+__pycache__
+.idea
